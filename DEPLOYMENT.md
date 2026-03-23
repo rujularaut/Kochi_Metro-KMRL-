@@ -337,7 +337,7 @@ docker compose -f docker-compose.prod.yml up -d --build
 ```env
 # Database
 MONGODB_URI=mongodb://localhost:27017/kmrl
-# For MongoDB Atlas: mongodb+srv://username:password@cluster.mongodb.net/kmrl
+# For MongoDB Atlas: mongodb+srv://<username>:<password>@cluster.mongodb.net/kmrl?retryWrites=true&w=majority
 
 # Server
 NODE_ENV=production

@@ -205,7 +205,7 @@ Visit your frontend URL: `https://kmrl-frontend-production.up.railway.app`
 ```env
 NODE_ENV=production
 PORT=3000
-MONGODB_URI=mongodb+srv://user:pass@cluster.mongodb.net/kmrl
+MONGODB_URI=mongodb+srv://<username>:<password>@cluster.mongodb.net/kmrl?retryWrites=true&w=majority
 JWT_SECRET=your-strong-random-secret-here
 CORS_ORIGIN=https://your-frontend-url.com
 ```
